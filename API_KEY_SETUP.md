@@ -4,7 +4,7 @@
 
 ### 1. **Added Your API Key**
 - ✅ Created `backend/.env` with your API key already configured
-- ✅ API key: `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`
+-
 - ✅ Model: `gpt-4-mini` (fast and cost-effective)
 
 ### 2. **Fixed PowerShell Syntax Issues**
